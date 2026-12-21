@@ -1,20 +1,17 @@
 # Mouaadag Tap
 
-## How do I install packages?
+Homebrew formulae for my own projects.
 
-`brew install mouaadag/tap/<package>`
+## XM6Menu
 
-You can also run `brew tap mouaadag/tap` and then install by name.
-If a formula and a cask share a name, use `brew install --cask` to select the cask.
+A macOS menu bar app to control Sony WH-1000XM6 headphones. See [Mouaadag/xm6menu](https://github.com/Mouaadag/xm6menu).
 
-Or, in a `brew bundle` `Brewfile`:
-
-```ruby
-tap "mouaadag/tap"
-brew "<formula>"
-cask "<cask>"
+```bash
+brew install mouaadag/tap/xm6menu
 ```
 
-## Documentation
+```bash
+xm6menu
+```
 
-`brew help`, `man brew` or check [Homebrew's documentation](https://docs.brew.sh).
+The first command builds the app from source on your Mac: it needs Xcode, macOS 27 and Apple Silicon. The second copies `XM6Menu.app` to `/Applications` and starts it.
