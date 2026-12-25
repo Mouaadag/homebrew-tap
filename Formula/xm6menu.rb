@@ -2,8 +2,8 @@ class Xm6menu < Formula
   desc "Menu bar app to control Sony WH-1000XM6 headphones"
   homepage "https://github.com/Mouaadag/xm6menu"
   url "https://github.com/Mouaadag/xm6menu.git",
-      tag:      "v1.0.0",
-      revision: "356b0f560f8e603e662f2317bf5f43018ac5b41f"
+      tag:      "v1.0.1",
+      revision: "4eb77c6fffe422117908667d982642b24b8a0e00"
   license "MIT"
   head "https://github.com/Mouaadag/xm6menu.git", branch: "main"
 
